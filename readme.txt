@@ -1,2 +1,1 @@
-Hello Git
-这是第二行
+这是第一行：hello git
